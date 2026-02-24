@@ -1,0 +1,429 @@
+📘 JotnoCare
+Complete Product Vision & Feature Documentation (2026 Edition)
+1. Product Overview
+
+JotnoCare is a comprehensive personal health management application designed to help individuals manage their medical records, medicines, doctor interactions, reminders, food safety alerts, and health insights in one centralized platform.
+
+The goal of JotnoCare is to transform reactive healthcare into proactive, organized, and intelligent health management.
+
+JotnoCare is not just a medicine reminder app — it is a complete personal health ecosystem.
+
+2. Core Mission
+
+To empower individuals with:
+
+Organized medical data
+
+Smart medicine management
+
+Proactive health alerts
+
+Voice-powered convenience
+
+AI-assisted health insights
+
+Food safety awareness
+
+Secure and private data storage
+
+3. Target Users
+
+Individuals managing chronic illnesses
+
+Elderly users
+
+Caregivers managing family health
+
+Busy professionals
+
+Health-conscious users
+
+Parents managing children’s health
+
+Users tracking prescriptions and appointments
+
+4. Core Modules & Features
+4.1 Dashboard (Home Screen)
+
+Purpose: Provide a centralized overview of health activities.
+
+Features:
+
+Upcoming medicine reminders
+
+Today’s schedule
+
+Missed medicines summary
+
+Upcoming doctor appointments
+
+Recent health records
+
+Quick action buttons:
+
+Add Medicine
+
+Add Doctor
+
+Add Record
+
+Add Symptoms
+
+Future Enhancements:
+
+Daily health score
+
+Medication adherence percentage
+
+Personalized health tips
+
+AI-based insights summary
+
+4.2 Doctor Management Module
+
+Purpose: Organize all doctor-related information and interactions.
+
+Features:
+
+Add new doctor
+
+Edit doctor information
+
+Store doctor contact details
+
+Save clinic/hospital information
+
+View doctor profile page (dynamic route support)
+
+Link medicines to specific doctors
+
+Add medical records per doctor
+
+Add symptoms related to doctor visits
+
+Add consultation notes
+
+Blood donor listing feature
+
+Symptom questionnaire form
+
+Appointment reminders
+
+Future Enhancements:
+
+Teleconsultation integration
+
+Doctor rating system
+
+Consultation history analytics
+
+Upload prescriptions (PDF/Image)
+
+Doctor specialization tagging
+
+4.3 Medicine Management Module
+
+Purpose: Track and manage medicines efficiently.
+
+Features:
+
+Add medicine manually
+
+Medicine name
+
+Dosage
+
+Frequency
+
+Duration
+
+Start date / End date
+
+Linked doctor
+
+Add notes
+
+Medicine reminder notifications
+
+Mark as taken / skipped
+
+Track missed doses
+
+Advanced Feature: Medicine Autocomplete System
+
+When user types:
+
+"Para..." → Suggest "Paracetamol"
+
+After selection → Suggest dosage variants (500mg, 650mg, etc.)
+
+API-based medicine suggestion
+
+Global medicine database support
+
+Future Enhancements:
+
+Barcode scanning for medicines
+
+Expiry tracking
+
+Medicine interaction warning
+
+Refill reminders
+
+Adherence analytics
+
+Cloud sync for medicine data
+
+4.4 Health Records Module
+
+Purpose: Store and monitor personal health data.
+
+Features:
+
+Add health records
+
+Add symptoms
+
+Maintain medical history
+
+Symptom questionnaire
+
+Blood pressure logs (future)
+
+Sugar level logs (future)
+
+Weight tracking (future)
+
+BMI auto calculation (future)
+
+Future Enhancements:
+
+Health trend graphs
+
+Export health reports
+
+Share records with doctors
+
+AI-based risk detection
+
+Chronic disease monitoring
+
+4.5 Reminder & Notification System
+
+Purpose: Ensure users never miss important health tasks.
+
+Notification Types:
+
+Local Notifications:
+
+Medicine reminders
+
+Appointment reminders
+
+Water intake reminders
+
+Follow-up test reminders
+
+Food expiry reminders
+
+Cloud Push Notifications:
+
+Food safety alerts
+
+Public health warnings
+
+Awareness campaigns
+
+Advanced Features:
+
+Snooze option
+
+Mark as completed
+
+Smart repetition rules
+
+Missed dose analytics
+
+Intelligent reminder adjustment
+
+4.6 Food Safety Alert System (Unique Feature)
+
+Purpose: Protect users from unsafe food products.
+
+Core Concept:
+
+User enters:
+
+Product name
+
+Batch code
+
+System checks:
+
+Government recall databases
+
+Food safety authority alerts
+
+Contamination warnings
+
+Expiry recalls
+
+If matched:
+
+Immediate push notification alert
+
+Example Alert:
+“Batch #A123 of Product X has been recalled due to contamination.”
+
+Future Enhancements:
+
+Barcode scanning for food items
+
+Automatic recall monitoring
+
+Region-based recall alerts
+
+Expiry date tracking
+
+Integration with grocery apps
+
+Competitive Advantage:
+This feature differentiates JotnoCare from traditional health tracking apps.
+
+4.7 Voice Command System
+
+Purpose: Provide hands-free intelligent interaction.
+
+Voice Capabilities:
+
+User can say:
+
+"Add paracetamol 650 mg twice daily for 5 days"
+
+"Remind me to take insulin at 8 PM"
+
+"Add doctor appointment tomorrow 5 PM"
+
+"Show my upcoming medicines"
+
+System processes:
+
+Speech-to-text conversion
+
+Natural language interpretation
+
+Automatic form filling
+
+Future Enhancements:
+
+Voice-based health summary
+
+Voice-triggered analytics
+
+AI conversational assistant
+
+Multilingual support
+
+4.8 AI Integration (Future Roadmap)
+
+Purpose: Make JotnoCare intelligent and proactive.
+
+Planned AI Features:
+
+Symptom analysis assistant
+
+Risk detection alerts
+
+Medicine interaction warning
+
+Health trend predictions
+
+Personalized health advice
+
+Missed medicine behavior analysis
+
+Smart health summary reports
+
+Example:
+“You missed 12% of your evening medicines this month.”
+
+4.9 Data & Security Architecture
+
+Data Handling:
+
+Local storage
+
+Cloud sync (future)
+
+Encrypted storage
+
+Secure authentication
+
+Security Goals:
+
+End-to-end encryption
+
+GDPR compliance
+
+HIPAA-aligned architecture
+
+Secure backups
+
+Multi-device synchronization
+
+Privacy Principle:
+User health data remains fully private and protected.
+
+5. Technical Architecture Overview
+
+Structure:
+
+UI Layer (Screens)
+
+Reusable Components
+
+Global State Management
+
+API Integration Layer
+
+Notification System
+
+Cloud Database (Future)
+
+AI Integration Layer (Future)
+
+Routing:
+
+Tab-based navigation
+
+Stack-based navigation
+
+Dynamic route support
+
+State Management:
+
+Context-based global health state
+
+Query-based API caching
+
+6. Unique Selling Points (USP)
+
+Combines medicine + doctor + records + food safety
+
+Batch-code based food recall system
+
+Voice-command health management
+
+Structured medical organization
+
+Proactive notifications
+
+AI-ready architecture
+
+Personal health ecosystem approach
+
+
+
+--------------------------
+No Jsx/tsx/ts file not used whole app should be in the js file
